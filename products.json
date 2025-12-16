@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White Shirt",
+    "price": 1299,
+    "category": "Men",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500&h=600&fit=crop",
+    "description": "Premium quality cotton shirt perfect for office wear and formal occasions. Features a classic fit and breathable fabric."
+  },
+  {
+    "id": 2,
+    "name": "Casual Denim Jacket",
+    "price": 2499,
+    "category": "Men",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=600&fit=crop",
+    "description": "Stylish denim jacket with a modern fit. Perfect for layering and casual outings."
+  },
+  {
+    "id": 3,
+    "name": "Summer Floral Dress",
+    "price": 1899,
+    "category": "Women",
+    "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=500&h=600&fit=crop",
+    "description": "Beautiful floral print dress made from lightweight fabric. Perfect for summer days and evening events."
+  },
+  {
+    "id": 4,
+    "name": "Elegant Black Dress",
+    "price": 2199,
+    "category": "Women",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500&h=600&fit=crop",
+    "description": "Timeless black dress with elegant design. Suitable for cocktail parties and formal dinners."
+  },
+  {
+    "id": 5,
+    "name": "Kids Colorful T-Shirt",
+    "price": 599,
+    "category": "Kids",
+    "image": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=500&h=600&fit=crop",
+    "description": "Comfortable cotton t-shirt with vibrant colors. Soft fabric perfect for active kids."
+  },
+  {
+    "id": 6,
+    "name": "Kids Denim Jeans",
+    "price": 899,
+    "category": "Kids",
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=500&h=600&fit=crop",
+    "description": "Durable denim jeans designed for comfort and play. Features adjustable waist for growing kids."
+  },
+  {
+    "id": 7,
+    "name": "Men's Slim Fit Jeans",
+    "price": 1599,
+    "category": "Men",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&h=600&fit=crop",
+    "description": "Modern slim fit jeans with stretch fabric for comfort. Perfect for everyday wear."
+  },
+  {
+    "id": 8,
+    "name": "Leather Jacket",
+    "price": 4999,
+    "category": "Men",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=600&fit=crop",
+    "description": "Premium leather jacket with classic biker style. Durable and stylish for all seasons."
+  },
+  {
+    "id": 9,
+    "name": "Women's Blazer",
+    "price": 2899,
+    "category": "Women",
+    "image": "https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=500&h=600&fit=crop",
+    "description": "Professional blazer with tailored fit. Perfect for business meetings and formal occasions."
+  },
+  {
+    "id": 10,
+    "name": "Casual Blouse",
+    "price": 1199,
+    "category": "Women",
+    "image": "https://images.unsplash.com/photo-1564257577-1a5b7fa5d6b1?w=500&h=600&fit=crop",
+    "description": "Lightweight blouse with elegant design. Versatile piece for office and casual wear."
+  },
+  {
+    "id": 11,
+    "name": "Kids Hoodie",
+    "price": 799,
+    "category": "Kids",
+    "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500&h=600&fit=crop",
+    "description": "Cozy hoodie with soft fleece lining. Perfect for cool weather and outdoor activities."
+  },
+  {
+    "id": 12,
+    "name": "Kids Summer Shorts",
+    "price": 499,
+    "category": "Kids",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&h=600&fit=crop",
+    "description": "Comfortable cotton shorts for summer play. Breathable and easy to move in."
+  },
+  {
+    "id": 13,
+    "name": "Men's Polo Shirt",
+    "price": 999,
+    "category": "Men",
+    "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=500&h=600&fit=crop",
+    "description": "Classic polo shirt with modern fit. Great for casual and smart-casual occasions."
+  },
+  {
+    "id": 14,
+    "name": "Women's Cardigan",
+    "price": 1699,
+    "category": "Women",
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=600&fit=crop",
+    "description": "Soft knit cardigan perfect for layering. Comfortable and stylish for everyday wear."
+  },
+  {
+    "id": 15,
+    "name": "Sports Joggers",
+    "price": 1399,
+    "category": "Men",
+    "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=500&h=600&fit=crop",
+    "description": "Comfortable joggers with tapered fit. Perfect for workouts and casual wear."
+  }
+]
